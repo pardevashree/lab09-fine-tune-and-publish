@@ -1,0 +1,41 @@
+text,label
+weird noise was coming from the bike while ridding it.,bike_fault
+After applying the breaks bike didn't come to complete stop.,bike_fault
+I had to get off the bike multiple times to fix the chain off the chainrings.,bike_fault
+"the pedal was loose, making hard to put the foot stable while peddling.",bike_fault
+bike was dirty and covered in mud when i picked it up.,bike_fault
+The gears would not shift smoothly and often got stuck between gears.,bike_fault
+"The bike listing showed a front basket, but the bike provided did not have one.",bike_fault
+one of the spokes were out of the rim.,bike_fault
+seat height adjustment was not working and made my rented bike impossible to use.,bike_fault
+helmet was requested but did not received with the bike.,bike_fault
+I was charged peak-hour pricing during an off-peak ride,billing
+"I signed up for a monthly plan, but I was billed for an annual subscription.",billing
+"I returned the bike on time, but the system still charged me a late return fee.",billing
+"Customer service approved my refund, but I still haven't received the money.",billing
+I was charged for 2 hours even though i ride the bike for only 45 minutes.,billing
+Taxes on my receipt appear to have been calculated incorrectly.,billing
+"I asked for the refund, but got account credits in return.",billing
+My corporate discount was not reflected on my bill.,billing
+My security deposit was never refunded after I paid the amount and successfully return the bike at docking station.,billing
+I was chrged a damage fee for a bike that was already damaged when I rented it.,billing
+"The docking station at Bloor was out of service, had to ride to another location.",station
+"Bathurst docking station was dirty, poorly maintained, and difficult to use.",station
+The bike station was difficult to locate because the map pin was inaccurate.,station
+Station was poorly lit during evening hours.,station
+"Snow had not been cleared around the station, making it difficult to reach the bikes.",station
+"The station lacked security cameras, which raised safety concerns.",station
+The station near my workplace is frequently empty when I need a bike..,station
+Several abandoned bikes were blocking access to the station.,station
+The bike racks were placed too close together and were difficult to access.,station
+The station map of union displayed outdated route information.,station
+Someone changed my account details and I did not authorize it.,account
+I keep getting logged out every time I open the app.,account
+I am unable to update my payment method in my profile.,account
+My saved preferences disappeared after the latest update.,account
+The app keeps asking me to complete registration even though my profile is finished.,account
+My account was suddenly suspended without explanation.,account
+My account dashboard is showing incorrect membership information.,account
+The app shows an old home address that I cannot edit.,account
+I am not receiving account notifications or alerts.,account
+My loyalty points are missing from my account.,account
