@@ -74,4 +74,4 @@ body, same seed repeats a run, and memorizing a tiny batch.
 The training text is invented from a few sentence patterns, so scores can be
 higher than with real customers. The test result is one run on one seed. Only
 40 own messages. The app always picks a queue, even for messages that say
-nothing.
+nothing.  A spelling slip can flip the answer: "makijng" gave station at 95%, but the correct spelling gave bike_fault.
