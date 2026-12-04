@@ -1,0 +1,32 @@
+{
+  "n_train": 400,
+  "seed": 0,
+  "test": {
+    "most_common": {
+      "accuracy": 0.2916666666666667,
+      "macro_f1": 0.11290322580645161
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.8333333333333334,
+      "macro_f1": 0.8345102464765057
+    },
+    "whole_model": {
+      "accuracy": 0.8875,
+      "macro_f1": 0.8907219027962062
+    }
+  },
+  "own_40": {
+    "most_common": {
+      "accuracy": 0.25,
+      "macro_f1": 0.1
+    },
+    "tfidf_logreg": {
+      "accuracy": 0.825,
+      "macro_f1": 0.8206453634085213
+    },
+    "whole_model": {
+      "accuracy": 0.95,
+      "macro_f1": 0.9484126984126984
+    }
+  }
+}
