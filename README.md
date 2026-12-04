@@ -61,8 +61,7 @@ directly comparable with the test score.
 
 ## Publishing
 Model and model card: public Hugging Face model repository (link above).
-No Space was deployed (fallback). The app runs from the published model, shown
-in `reports/demo.mp4`. No token is stored in the repository.
+No Space was deployed (fallback). The app runs from the published model.  No token is stored in the repository.  demo video: https://drive.google.com/file/d/1ul_ytTj5yEoxN5Oe1mJpittwOMETsjel/view?usp=drive_link  Screenshot: reports/app_from_hub.png
 
 ## Tests
 `python -m pytest`. Covers: split sizes and no overlap (parametrized over

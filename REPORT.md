@@ -33,4 +33,4 @@ would change if the fine-tuned model kept its lead on real customer messages.
 **Limits.** All training text was invented. The test result is one run on one
 seed. I tuned the fine-tuning settings on one seed and 50 examples, and I did
 not tune TF-IDF. This evidence cannot tell the support lead how either method
-behaves on real tickets.  The model can be confidently wrong on a spelling slip: "my bike was making a weird noise" gave bike_fault, but with the typo "makijng" it gave station at 95%. A high score is not proof that the queue is right.
+behaves on real tickets.  The model can be wrong on wording it has not seen. "Bike I rented was making weird noise" got station at 56% and bike_fault at 40%. With a typo ("makijng"), a similar message got station at 95%, while the correct spelling gave bike_fault. A high score is not proof that the queue is right.
