@@ -24,7 +24,7 @@ def classify(text):
     enc = tok(text, truncation=True, max_length=64, return_tensors="pt")
     with torch.no_grad():
         probs = torch.softmax(model(**enc).logits, dim=-1)[0]
-    return {name: float(p) for name, p in zip(LABELS, probs)}, ""
+    return {name: float(p) for name, p in zip(LABELS, probs, strict=True)}, ""
 
 
 demo = gr.Interface(

@@ -7,8 +7,6 @@ from transformers import (
     DataCollatorWithPadding,
 )
 
-
-
 MODEL_NAME = "distilbert/distilbert-base-uncased"
 LABELS = ["billing", "bike_fault", "station", "account"]
 LABEL2ID = {name: i for i, name in enumerate(LABELS)}

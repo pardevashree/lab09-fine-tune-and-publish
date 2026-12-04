@@ -24,4 +24,5 @@ def plot_learning_curve(results, path):
 
 
 if __name__ == "__main__":
-    plot_learning_curve(pd.read_csv("reports/results.csv"), "reports/learning_curve.png")
+    results = pd.read_csv("reports/results.csv")
+    plot_learning_curve(results, "reports/learning_curve.png")

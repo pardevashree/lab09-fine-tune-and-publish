@@ -32,12 +32,20 @@ def main(quick=False):
         for n in sizes:
             s = sample_train(train_df, n, seed=seed)
             rows.append(
-                {"method": "most_common", "n": n, "seed": seed,
-                 "val_accuracy": most_common_label(s, val_df)}
+                {
+                    "method": "most_common",
+                    "n": n,
+                    "seed": seed,
+                    "val_accuracy": most_common_label(s, val_df),
+                }
             )
             rows.append(
-                {"method": "tfidf_logreg", "n": n, "seed": seed,
-                 "val_accuracy": tfidf_logreg(s, val_df, seed=seed)}
+                {
+                    "method": "tfidf_logreg",
+                    "n": n,
+                    "seed": seed,
+                    "val_accuracy": tfidf_logreg(s, val_df, seed=seed),
+                }
             )
             for name, cfg in SETTINGS.items():
                 epochs = 1 if quick else cfg["epochs"]
@@ -48,8 +56,12 @@ def main(quick=False):
                 for h in history:
                     logs.append({"method": name, "n": n, "seed": seed, **h})
                 rows.append(
-                    {"method": name, "n": n, "seed": seed,
-                     "val_accuracy": history[-1]["val_accuracy"]}
+                    {
+                        "method": name,
+                        "n": n,
+                        "seed": seed,
+                        "val_accuracy": history[-1]["val_accuracy"],
+                    }
                 )
                 save(rows, logs, folder)
             print("done", seed, n)
